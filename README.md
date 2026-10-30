@@ -12,9 +12,9 @@ downloads follow [the fleet plan](https://github.com/djcdevelopment/baseline/blo
 
 > **The automated 4K photographic camera engine for Valheim: sub-centimetre pose accuracy, lighting and weather control, and cryptographic proof receipts for world archives.**
 
-[![Valheim 1.0.20](https://img.shields.io/badge/Valheim-1.0.20%20verified-blue.svg)](#)
+[![Valheim 1.0.21](https://img.shields.io/badge/Valheim-1.0.21%20verified-blue.svg)](#)
 [![BepInEx 5](https://img.shields.io/badge/BepInEx-5.4.2202-green.svg)](#)
-[![Version](https://img.shields.io/badge/Version-0.3.5-brightgreen.svg)](#)
+[![Version](https://img.shields.io/badge/Version-0.3.6-brightgreen.svg)](#)
 [![Hardware Verified](https://img.shields.io/badge/OMEN%20Verified-0%20Errors-purple.svg)](#)
 [![Archify Diagram](https://img.shields.io/badge/Archify-Showcase%209%2F9-0891b2.svg)](https://djcdevelopment.github.io/SelfieStick/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](#)
@@ -23,7 +23,7 @@ downloads follow [the fleet plan](https://github.com/djcdevelopment/baseline/blo
 
 ---
 
-**Compatibility:** Valheim 1.0.0-1.0.20; latest build, reflection surface, and isolated boot verification completed on 1.0.20. See the [fleet compatibility evidence](https://github.com/djcdevelopment/deepnorthtesting/blob/main/docs/compatibility/valheim-1.0.20.md).
+**Compatibility:** Valheim 1.0.0-1.0.21; latest Release build and Inspector plugin audit completed against 1.0.21. See the [fleet compatibility evidence](https://github.com/djcdevelopment/deepnorthtesting/tree/main/docs/compatibility).
 
 ---
 

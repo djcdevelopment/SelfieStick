@@ -9,7 +9,7 @@ namespace CameraProof
 {
     public sealed partial class Plugin
     {
-        public const string CaptureVersion = "0.3.5";
+        public const string CaptureVersion = "0.3.6";
 
         private static string WorldFile(World world) => typeof(World).GetField("m_worldName",
             System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic
