@@ -1,8 +1,8 @@
 {
   "name": "SelfieStick",
-  "version_number": "0.3.6",
+  "version_number": "0.3.7",
   "website_url": "https://djcdevelopment.github.io/SelfieStick/",
-  "description": "Valheim 1.0-1.0.21 photography engine: exact lens positioning, unattended 4K capture, weather control, and proof receipts.",
+  "description": "Valheim 1.0-1.0.32 photography engine: exact lens positioning, unattended 4K capture, weather control, and proof receipts.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2202"
   ]
